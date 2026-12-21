@@ -15,3 +15,4 @@
 /resources/viewer/standard_fonts/LICENSE_LIBERATION -whitespace
 /resources/viewer/wasm/LICENSE_OPENJPEG -whitespace
 /resources/viewer/wasm/LICENSE_QCMS -whitespace
+/composer.lock export-ignore
