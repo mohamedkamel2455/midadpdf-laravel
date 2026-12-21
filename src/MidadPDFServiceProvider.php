@@ -31,6 +31,11 @@ class MidadPDFServiceProvider extends ServiceProvider
                 $app['config']->get(
                     'midadpdf.defaults',
                     []
+                ),
+                null,
+                $app['config']->get(
+                    'midadpdf.branding',
+                    []
                 )
             )
         );
@@ -44,6 +49,13 @@ class MidadPDFServiceProvider extends ServiceProvider
         );
 
         if ($this->app->runningInConsole()) {
+
+            $this->publishes([
+                __DIR__ . '/../resources/viewer' =>
+                    public_path('vendor/midadpdf/viewer'),
+            ], 'midadpdf-viewer');
+
+
 
             $this->publishes([
                 __DIR__ . '/../config/midadpdf.php' =>

@@ -1,0 +1,17 @@
+# MidadPDF Laravel distribution exclusions
+/tests/** export-ignore
+/phpunit.xml export-ignore
+/phpunit.xml.dist export-ignore
+/.phpunit.result.cache export-ignore
+/vendor export-ignore
+
+*.backup* export-ignore
+*.bak export-ignore
+*.orig export-ignore
+*.log export-ignore
+
+# Preserve upstream license files without whitespace normalization
+/resources/viewer/cmaps/LICENSE -whitespace
+/resources/viewer/standard_fonts/LICENSE_LIBERATION -whitespace
+/resources/viewer/wasm/LICENSE_OPENJPEG -whitespace
+/resources/viewer/wasm/LICENSE_QCMS -whitespace

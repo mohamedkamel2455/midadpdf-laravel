@@ -13,6 +13,13 @@ return [
 
     'timeout' => 180,
 
+    'branding' => [
+        'company' => [],
+        'theme' => [],
+        'font' => null,
+        'font_path' => null,
+    ],
+
     'defaults' => [
 
         'format' => 'A4',
